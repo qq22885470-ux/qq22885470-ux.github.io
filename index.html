@@ -175,6 +175,81 @@
   .roles div{display:flex;gap:10px}
   .roles b{color:var(--ink);flex:none;width:86px}
 
+  /* 在线组队 */
+  .team-banner{display:flex;gap:12px;align-items:flex-start;background:#fff7e8;border:1px solid #f3ddae;
+    color:#7a5a1e;border-radius:16px;padding:15px 18px;margin-top:16px;font-size:14.5px}
+  .team-banner b{color:#8a5a00}
+  .team-banner .dotlive{flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold);margin-top:7px}
+  .team-banner.live{background:#e9f8f5;border-color:#bfe8e0;color:#0b5f56}
+  .team-banner.live b{color:#067a71}.team-banner.live .dotlive{background:var(--teal)}
+  @media (prefers-color-scheme:dark){.team-banner{background:#33270f;border-color:#5c4717;color:#e8cf9a}
+    .team-banner.live{background:#0d2f2c;border-color:#17554e;color:#a7e8df}}
+  .team-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+  .team-tools .spacer{flex:1}
+  .team-search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);
+    border-radius:11px;padding:0 12px;min-height:42px;flex:1 1 220px;max-width:340px}
+  .team-search input{border:0;outline:0;background:transparent;font:inherit;font-size:14.5px;color:var(--ink);width:100%;min-height:40px}
+  .team-tools select{font:inherit;font-size:14.5px;color:var(--ink);background:var(--card);
+    border:1px solid var(--line);border-radius:11px;padding:8px 10px;min-height:42px}
+  .btn-primary{border:0;cursor:pointer;background:var(--orange);color:#fff;font:inherit;font-weight:900;
+    padding:10px 22px;border-radius:11px;min-height:44px;box-shadow:0 8px 20px rgba(242,109,29,.28)}
+  .btn-primary:hover{filter:brightness(1.05)}
+  .btn-ghost{border:1px solid var(--line);cursor:pointer;background:var(--card);color:var(--ink);
+    font:inherit;font-weight:800;padding:9px 16px;border-radius:11px;min-height:44px}
+  .team-form{display:none;background:var(--card);border:1px solid var(--line);border-radius:18px;
+    box-shadow:var(--shadow);padding:22px;margin-top:16px}
+  .team-form.open{display:block}
+  .team-form h3{margin:0 0 4px;font-size:19px}
+  .team-form .hint{color:var(--sub);font-size:13.5px;margin:0 0 16px}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+  .seg label{cursor:pointer}
+  .seg input{position:absolute;opacity:0;pointer-events:none}
+  .seg span{display:block;border:2px solid var(--line);border-radius:14px;padding:13px 16px;background:var(--card)}
+  .seg b{display:block;font-size:16px}
+  .seg small{color:var(--sub);font-size:13px}
+  .seg input:checked+span{border-color:var(--blue);background:var(--chip)}
+  .seg input:focus-visible+span{outline:3px solid color-mix(in srgb,var(--blue) 45%,transparent)}
+  .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{display:grid;gap:6px;font-size:14px;font-weight:800}
+  .field .req{color:var(--orange)}
+  .field input,.field select,.field textarea{font:inherit;font-weight:400;font-size:15px;color:var(--ink);
+    background:var(--card);border:1px solid var(--line);border-radius:11px;padding:10px 12px;min-height:44px;width:100%}
+  .field textarea{min-height:88px;resize:vertical}
+  .field.wide{grid-column:1/-1}
+  .field small{color:var(--sub);font-weight:400;font-size:12.5px}
+  .form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+  .form-actions .privacy{color:var(--sub);font-size:13px;flex:1 1 240px}
+  .team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+  .post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .post.closed{opacity:.62}
+  .post-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .post .kind{font-size:12.5px;font-weight:900;padding:3px 11px;border-radius:999px;color:#fff}
+  .kind-member{background:var(--orange)}.kind-team{background:var(--blue)}
+  .post .when2{margin-left:auto;color:var(--sub);font-size:12.5px;white-space:nowrap}
+  .post h3{margin:11px 0 5px;font-size:18px;line-height:1.4}
+  .post .who{color:var(--sub);font-size:14px}
+  .post .who b{color:var(--ink)}
+  .skillchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+  .skillchips span{background:var(--chip);color:var(--blue);font-size:12.5px;font-weight:800;
+    padding:3px 10px;border-radius:999px}
+  .post .need{margin-top:12px;background:var(--chip);border-radius:12px;padding:10px 13px;font-size:14px}
+  .post .need b{color:var(--blue)}
+  .post .intro{color:var(--sub);font-size:14.5px;margin:12px 0 0;flex:1;white-space:pre-wrap;word-break:break-word}
+  .post-foot{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);
+    display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+  .contact-box{font-size:14px;color:var(--sub);display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+  .contact-box b{color:var(--ink);font-variant-numeric:tabular-nums;word-break:break-all}
+  .post-foot .btn-ghost{margin-left:auto;padding:7px 15px;min-height:38px;font-size:14px}
+  .post-foot .btn-ghost+.btn-ghost{margin-left:0}
+  .team-state{grid-column:1/-1;text-align:center;color:var(--sub);padding:44px 18px;background:var(--card);
+    border:1px dashed var(--line);border-radius:18px;font-size:15px}
+  .team-state b{color:var(--ink);display:block;font-size:17px;margin-bottom:5px}
+  .team-state button{margin-top:13px}
+  .hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0}
+  @media (max-width:760px){.team-grid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}
+    .team-search{max-width:none}.team-tools .spacer{display:none}}
+
   footer{margin:56px 0 34px;color:var(--sub);font-size:13.5px;border-top:1px solid var(--line);padding-top:20px}
   footer .src{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px}
   footer a{font-weight:700}
@@ -281,7 +356,7 @@
     .brand small{display:none}
     .top-in{flex-wrap:wrap;height:auto;padding:10px 0 2px;row-gap:2px}
     nav.main{width:100%;margin-left:0;justify-content:space-between;overflow:visible}
-    nav.main a,nav.main button{padding:8px 6px;font-size:14.5px}
+    nav.main a,nav.main button{padding:8px 4px;font-size:13.5px;gap:4px}
     .hero h1{font-size:33px}
     .hero h1 .grp{white-space:nowrap}
     .hero-in{padding:30px 22px 22px}.hero-stats{padding:0 22px 22px}
@@ -306,6 +381,7 @@
     </a>
     <nav class="main" aria-label="主导航">
       <a href="#library">赛事查询</a>
+      <a href="#team">组队大厅</a>
       <a href="#calendar">备赛日历</a>
       <a href="#guide">备赛指南</a>
       <button type="button" id="navFav">我的收藏 <span class="fav-n" id="favCount">0</span></button>
@@ -408,6 +484,87 @@
     </div>
 
     <div class="grid" id="cardGrid"></div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="sec-head">
+      <h2 id="teamTitle">在线组队大厅</h2>
+      <span class="count" id="teamCount"></span>
+      <p>全校同学自由组队：已有队伍招队友，或个人找队伍，填好信息发布后全校可见</p>
+    </div>
+
+    <div class="team-banner live" id="teamBanner" role="status">
+      <span class="dotlive" aria-hidden="true"></span>
+      <span id="teamBannerText"><b>组队大厅已开通。</b>发布组队帖后全校同学都能看到；联系方式默认打码，点「查看联系方式」才显示全文。</span>
+    </div>
+
+    <div class="team-tools">
+      <div class="pills" id="teamTypePills" role="group" aria-label="按帖子类型筛选">
+        <button type="button" class="pill on" data-ttype="">全部</button>
+        <button type="button" class="pill" data-ttype="find_member">招队友</button>
+        <button type="button" class="pill" data-ttype="find_team">找队伍</button>
+      </div>
+      <select id="teamDirSel" aria-label="按方向筛选"><option value="">全部方向</option></select>
+      <label class="team-search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="teamSearch" type="search" placeholder="搜比赛、技能、专业、角色" aria-label="搜索组队帖">
+      </label>
+      <span class="spacer"></span>
+      <button type="button" class="btn-ghost" id="teamRefresh">刷新</button>
+      <button type="button" class="btn-primary" id="teamPublishBtn" aria-expanded="false">＋ 发布组队帖</button>
+    </div>
+
+    <form class="team-form" id="teamForm" novalidate>
+      <h3>发布组队帖</h3>
+      <p class="hint">带 <span style="color:var(--orange);font-weight:900">*</span> 为必填。联系方式会公开显示（默认打码，点开才看全文），请勿填写身份证号、学号等敏感信息。</p>
+      <div class="seg" role="radiogroup" aria-label="帖子类型">
+        <label><input type="radio" name="tp_type" value="find_member" checked>
+          <span><b>招队友</b><small>我已有队伍或项目，想招人加入</small></span></label>
+        <label><input type="radio" name="tp_type" value="find_team">
+          <span><b>找队伍</b><small>我个人想参赛，想加入一支队伍</small></span></label>
+      </div>
+      <div class="fgrid">
+        <label class="field">姓名 / 昵称 <span class="req">*</span>
+          <input name="tp_name" maxlength="30" placeholder="如：小明" autocomplete="name"></label>
+        <label class="field">专业 <span class="req">*</span>
+          <input name="tp_major" maxlength="40" placeholder="如：新能源汽车工程技术"></label>
+        <label class="field">年级
+          <select name="tp_grade">
+            <option value="">请选择</option><option>大一</option><option>大二</option>
+            <option>大三</option><option>大四</option><option>研究生</option><option>其他</option>
+          </select></label>
+        <label class="field">方向
+          <select name="tp_direction" id="tpDirection"><option value="">请选择方向</option></select></label>
+        <label class="field wide">想打的比赛 <span class="req">*</span>
+          <input name="tp_competition" id="tpCompetition" maxlength="80" list="compList"
+            placeholder="输入或选择比赛名称，如：中国国际大学生创新大赛">
+          <datalist id="compList"></datalist></label>
+        <label class="field">我的技能 / 队伍已有能力
+          <input name="tp_skills" maxlength="120" placeholder="用逗号分隔，如：PPT路演, 数据分析, 单片机">
+          <small>会显示为标签，方便别人按技能搜到你</small></label>
+        <label class="field" id="needRolesField">需要的角色
+          <input name="tp_need_roles" maxlength="120" placeholder="如：缺1名做硬件的、1名写材料的"></label>
+        <label class="field">现有 / 期望人数
+          <input name="tp_team_size" type="number" min="1" max="50" inputmode="numeric" placeholder="如：3"></label>
+        <label class="field">联系方式类型
+          <select name="tp_contact_type">
+            <option>微信</option><option>QQ</option><option>手机号</option><option>邮箱</option><option>其他</option>
+          </select></label>
+        <label class="field wide">联系方式 <span class="req">*</span>
+          <input name="tp_contact" maxlength="60" placeholder="微信号 / QQ号 / 手机号 / 邮箱">
+          <small>公开可见（默认打码展示）。建议留微信或 QQ，谨慎留手机号</small></label>
+        <label class="field wide">介绍一下
+          <textarea name="tp_intro" maxlength="500" placeholder="项目进展、想找什么样的人、你的经历与投入时间……（500字内）"></textarea></label>
+      </div>
+      <input class="hp" name="tp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-actions">
+        <span class="privacy">发布即表示同意将以上信息公开在大厅；组队完成后请联系管理员下架，或在帖子里注明已组满。</span>
+        <button type="button" class="btn-ghost" id="teamFormCancel">取消</button>
+        <button type="submit" class="btn-primary" id="teamSubmit">发布到大厅</button>
+      </div>
+    </form>
+
+    <div class="team-grid" id="teamGrid" aria-live="polite"></div>
   </section>
 
   <section id="calendar" aria-labelledby="calTitle">
@@ -950,6 +1107,7 @@ function openSheet(id){
 
     +'<div class="actions">'
     +'<button type="button" class="primary" data-fav="'+d.id+'">'+(on?"已收藏 · 点击取消":"收藏赛事")+'</button>'
+    +'<button type="button" data-team="'+d.id+'">去组队找队友</button>'
     +'<button type="button" data-print="1">打印</button>'
     +'<button type="button" data-copycheck="1">复制备赛清单</button>'
     +"</div>";
@@ -1004,6 +1162,13 @@ document.addEventListener("click",function(e){
     document.getElementById("favCount").textContent=favs.size;
     render();
     if(mask.classList.contains("open")) openSheet(id);
+    return;
+  }
+  var teamBtn=e.target.closest("[data-team]");
+  if(teamBtn){
+    var td=DATA.filter(function(x){return x.id===teamBtn.getAttribute("data-team")})[0];
+    closeSheet();
+    if(td&&typeof openTeamFor==="function") openTeamFor(td);
     return;
   }
   if(e.target.closest("[data-print]")){openPrint();return}
@@ -1062,6 +1227,319 @@ for(var m=1;m<=12;m++){
 document.getElementById("statTotal").textContent=DATA.length;
 document.getElementById("statCats").textContent=Object.keys(CATS).length;
 buildPills();buildCalendar();render();
+</script>
+<script>
+/* ============================================================
+   在线组队大厅 —— Supabase 配置（已接通，2026-12-29 实测 GET 200）
+   publishable key 是公开密钥，可放在前端；数据安全靠 RLS 策略。
+   下方为建表 SQL 备查（team_posts 表已建好）。
+
+   create table public.team_posts (
+     id bigint generated always as identity primary key,
+     created_at timestamptz not null default now(),
+     type text not null check (type in ('find_team','find_member')),
+     name text not null check (char_length(name) between 1 and 30),
+     major text not null check (char_length(major) between 1 and 40),
+     grade text,
+     competition text not null check (char_length(competition) between 1 and 80),
+     direction text,
+     skills text,
+     need_roles text,
+     team_size int check (team_size is null or team_size between 1 and 50),
+     contact_type text,
+     contact text not null check (char_length(contact) between 3 and 60),
+     intro text check (intro is null or char_length(intro) <= 500),
+     status text not null default 'open' check (status in ('open','closed'))
+   );
+   alter table public.team_posts enable row level security;
+   create policy "public read" on public.team_posts
+     for select to anon using (true);
+   create policy "public insert" on public.team_posts
+     for insert to anon with check (status = 'open');
+   ============================================================ */
+var SUPABASE_URL = 'https://ywmabibfbntftrqexlak.supabase.co';
+var SUPABASE_ANON_KEY = 'sb_publishable_8UZHZXRt7OgwpF03Fq84jQ_QlIDdReq';
+
+(function(){
+  var configured = /^https:\/\//.test(SUPABASE_URL) && SUPABASE_ANON_KEY.indexOf('YOUR_') !== 0;
+  var base = SUPABASE_URL.replace(/\/+$/, '');
+  var posts = [], loadState = configured ? 'loading' : 'unconfigured', loadErr = '';
+  var fType = '', fDir = '', fQ = '', lastSubmitAt = 0;
+  var gridEl = document.getElementById('teamGrid');
+  var form = document.getElementById('teamForm');
+  var banner = document.getElementById('teamBanner');
+  var bannerText = document.getElementById('teamBannerText');
+
+  function tesc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+      .replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function headers(extra){
+    var h = { 'apikey': SUPABASE_ANON_KEY, 'Authorization': 'Bearer ' + SUPABASE_ANON_KEY };
+    if (extra) for (var k in extra) h[k] = extra[k];
+    return h;
+  }
+  function req(path, opts){
+    opts = opts || {};
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 12000) : null;
+    var o = { method: opts.method || 'GET', headers: headers(opts.headers) };
+    if (opts.body) o.body = opts.body;
+    if (ctrl) o.signal = ctrl.signal;
+    return fetch(base + path, o).then(function(r){
+      if (timer) clearTimeout(timer);
+      return r.text().then(function(t){
+        var data = null;
+        try { data = t ? JSON.parse(t) : null; } catch(e) {}
+        if (!r.ok) throw new Error((data && (data.message || data.hint)) || ('请求失败（' + r.status + '）'));
+        return data;
+      });
+    }, function(e){
+      if (timer) clearTimeout(timer);
+      throw new Error(e && e.name === 'AbortError' ? '网络超时，请稍后再试' : '连不上组队服务器，请检查网络后再试');
+    });
+  }
+  function relTime(iso){
+    var t = Date.parse(iso); if (isNaN(t)) return '';
+    var diff = Date.now() - t, min = Math.floor(diff / 60000);
+    if (min < 1) return '刚刚';
+    if (min < 60) return min + ' 分钟前';
+    var h = Math.floor(min / 60);
+    if (h < 24) return h + ' 小时前';
+    var d = Math.floor(h / 24);
+    if (d < 30) return d + ' 天前';
+    var dt = new Date(t);
+    return dt.getFullYear() + '-' + (dt.getMonth()+1) + '-' + dt.getDate();
+  }
+  function maskContact(c){
+    c = String(c || '');
+    if (c.length <= 4) return c.charAt(0) + '***';
+    return c.slice(0, 2) + '***' + c.slice(-2);
+  }
+  function skillChips(s){
+    if (!s) return '';
+    var arr = String(s).split(/[,，、\/;；]/).map(function(x){ return x.trim(); })
+      .filter(Boolean).slice(0, 8);
+    if (!arr.length) return '';
+    return '<div class="skillchips">' + arr.map(function(x){
+      return '<span>' + tesc(x) + '</span>'; }).join('') + '</div>';
+  }
+
+  function visiblePosts(){
+    return posts.filter(function(p){
+      if (fType && p.type !== fType) return false;
+      if (fDir && p.direction !== fDir) return false;
+      if (fQ) {
+        var hay = [p.competition, p.name, p.major, p.grade, p.direction, p.skills, p.need_roles, p.intro]
+          .join(' ').toLowerCase();
+        if (hay.indexOf(fQ.toLowerCase()) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderPosts(){
+    var countEl = document.getElementById('teamCount');
+    if (loadState === 'unconfigured') {
+      countEl.textContent = '';
+      gridEl.innerHTML = '<div class="team-state"><b>组队功能即将开通</b>'
+        + '数据库接通后，这里会实时显示全校同学的组队帖：招队友、找队伍，按比赛和技能筛选，点开即可查看联系方式。</div>';
+      return;
+    }
+    if (loadState === 'loading') {
+      countEl.textContent = '';
+      gridEl.innerHTML = '<div class="team-state"><b>正在加载组队帖…</b>稍等一下，马上就好。</div>';
+      return;
+    }
+    if (loadState === 'error') {
+      countEl.textContent = '';
+      gridEl.innerHTML = '<div class="team-state"><b>组队帖没加载出来</b>' + tesc(loadErr)
+        + '<br><button type="button" class="btn-ghost" id="teamRetry">重新加载</button></div>';
+      document.getElementById('teamRetry').onclick = loadPosts;
+      return;
+    }
+    var list = visiblePosts();
+    var openN = posts.filter(function(p){ return p.status !== 'closed'; }).length;
+    countEl.textContent = '共 ' + posts.length + ' 条 · 招募中 ' + openN + ' 条';
+    if (!posts.length) {
+      gridEl.innerHTML = '<div class="team-state"><b>大厅还空着</b>'
+        + '还没有人发组队帖。点右上角「发布组队帖」，做第一个招队友 / 找队伍的人。</div>';
+      return;
+    }
+    if (!list.length) {
+      gridEl.innerHTML = '<div class="team-state"><b>没有符合条件的组队帖</b>'
+        + '换个比赛、方向或关键词试试，或者自己发一条招队友。</div>';
+      return;
+    }
+    gridEl.innerHTML = list.map(function(p){
+      var idx = posts.indexOf(p);
+      var isMember = p.type === 'find_member';
+      var closed = p.status === 'closed';
+      var who = '<b>' + tesc(p.name) + '</b>'
+        + (p.major ? ' · ' + tesc(p.major) : '')
+        + (p.grade ? ' · ' + tesc(p.grade) : '')
+        + (p.team_size ? ' · ' + (isMember ? '现有 ' : '期望 ') + tesc(p.team_size) + ' 人' : '');
+      return '<article class="post' + (closed ? ' closed' : '') + '">'
+        + '<div class="post-top"><span class="kind ' + (isMember ? 'kind-member' : 'kind-team') + '">'
+        + (isMember ? '招队友' : '找队伍') + '</span>'
+        + (p.direction ? '<span class="tag2 tag-cat">' + tesc(p.direction) + '</span>' : '')
+        + (closed ? '<span class="tag2 tag-lv">已组满</span>' : '')
+        + '<span class="when2">' + tesc(relTime(p.created_at)) + '</span></div>'
+        + '<h3>' + tesc(p.competition) + '</h3>'
+        + '<div class="who">' + who + '</div>'
+        + skillChips(p.skills)
+        + (p.need_roles ? '<div class="need"><b>' + (isMember ? '需要：' : '想担任：') + '</b>'
+            + tesc(p.need_roles) + '</div>' : '')
+        + (p.intro ? '<p class="intro">' + tesc(p.intro) + '</p>' : '<p class="intro"></p>')
+        + '<div class="post-foot"><span class="contact-box">' + tesc(p.contact_type || '联系方式')
+        + ' <b data-contact="' + idx + '">' + tesc(maskContact(p.contact)) + '</b></span>'
+        + (closed ? '' : '<button type="button" class="btn-ghost" data-reveal="' + idx + '">查看联系方式</button>')
+        + '</div></article>';
+    }).join('');
+  }
+
+  function loadPosts(){
+    if (!configured) { loadState = 'unconfigured'; renderPosts(); return; }
+    loadState = 'loading'; renderPosts();
+    req('/rest/v1/team_posts?select=*&order=created_at.desc&limit=100')
+      .then(function(data){
+        posts = Array.isArray(data) ? data : [];
+        loadState = 'ready'; renderPosts();
+      })
+      .catch(function(e){ loadState = 'error'; loadErr = e.message; renderPosts(); });
+  }
+
+  /* 筛选控件 */
+  var dirSel = document.getElementById('teamDirSel');
+  var tpDir = document.getElementById('tpDirection');
+  Object.keys(CATS).forEach(function(c){
+    [dirSel, tpDir].forEach(function(sel){
+      var o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o);
+    });
+  });
+  document.getElementById('compList').innerHTML = DATA.map(function(d){
+    return '<option value="' + tesc(d.name) + '"></option>'; }).join('');
+  document.getElementById('teamTypePills').addEventListener('click', function(e){
+    var b = e.target.closest('[data-ttype]'); if (!b) return;
+    fType = b.getAttribute('data-ttype');
+    this.querySelectorAll('.pill').forEach(function(x){ x.classList.toggle('on', x === b); });
+    renderPosts();
+  });
+  dirSel.onchange = function(){ fDir = dirSel.value; renderPosts(); };
+  document.getElementById('teamSearch').addEventListener('input', function(e){
+    fQ = e.target.value.trim(); renderPosts();
+  });
+  document.getElementById('teamRefresh').onclick = function(){
+    if (!configured) { showToast('组队功能即将开通，敬请期待'); return; }
+    loadPosts(); showToast('正在刷新组队帖');
+  };
+
+  /* 查看 / 复制联系方式 */
+  gridEl.addEventListener('click', function(e){
+    var rev = e.target.closest('[data-reveal]');
+    if (rev) {
+      var p = posts[+rev.getAttribute('data-reveal')]; if (!p) return;
+      var box = gridEl.querySelector('[data-contact="' + rev.getAttribute('data-reveal') + '"]');
+      if (box) box.textContent = p.contact;
+      rev.textContent = '复制联系方式';
+      rev.setAttribute('data-copy-contact', rev.getAttribute('data-reveal'));
+      rev.removeAttribute('data-reveal');
+      return;
+    }
+    var cp = e.target.closest('[data-copy-contact]');
+    if (cp) {
+      var p2 = posts[+cp.getAttribute('data-copy-contact')];
+      if (p2) copyText(String(p2.contact), '联系方式已复制，去添加好友吧');
+    }
+  });
+
+  /* 发布表单 */
+  var publishBtn = document.getElementById('teamPublishBtn');
+  function setFormOpen(open){
+    form.classList.toggle('open', open);
+    publishBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    publishBtn.textContent = open ? '收起表单' : '＋ 发布组队帖';
+  }
+  publishBtn.onclick = function(){ setFormOpen(!form.classList.contains('open')); };
+  document.getElementById('teamFormCancel').onclick = function(){ setFormOpen(false); };
+  form.querySelectorAll('input[name="tp_type"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      document.getElementById('needRolesField').firstChild.textContent =
+        r.value === 'find_member' ? '需要的角色\n          ' : '想担任的角色\n          ';
+    });
+  });
+
+  window.openTeamFor = function(d){
+    document.getElementById('team').scrollIntoView({ behavior: 'smooth' });
+    setFormOpen(true);
+    document.getElementById('tpCompetition').value = d.name;
+    tpDir.value = d.cat;
+    fQ = d.name; document.getElementById('teamSearch').value = d.name;
+    renderPosts();
+    showToast(configured ? '已为你填好比赛，补齐信息即可发布' : '组队功能即将开通，表单可先预览');
+  };
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (form.tp_website.value) return; /* 蜜罐：机器人填写则静默丢弃 */
+    var fd = new FormData(form);
+    var val = function(k){ return String(fd.get(k) || '').trim(); };
+    var payload = {
+      type: val('tp_type') || 'find_member',
+      name: val('tp_name'), major: val('tp_major'), grade: val('tp_grade') || null,
+      competition: val('tp_competition'), direction: val('tp_direction') || null,
+      skills: val('tp_skills') || null, need_roles: val('tp_need_roles') || null,
+      team_size: val('tp_team_size') ? parseInt(val('tp_team_size'), 10) : null,
+      contact_type: val('tp_contact_type') || '微信', contact: val('tp_contact'),
+      intro: val('tp_intro') || null, status: 'open'
+    };
+    var missing = [];
+    if (!payload.name) missing.push('姓名/昵称');
+    if (!payload.major) missing.push('专业');
+    if (!payload.competition) missing.push('想打的比赛');
+    if (!payload.contact) missing.push('联系方式');
+    if (missing.length) { showToast('请先填写：' + missing.join('、')); return; }
+    if (payload.contact.length < 3) { showToast('联系方式太短，请检查'); return; }
+    if (payload.team_size !== null && (isNaN(payload.team_size) || payload.team_size < 1 || payload.team_size > 50)) {
+      showToast('人数请填 1–50'); return;
+    }
+    if (!configured) {
+      showToast('组队功能即将开通，数据库接通后即可发布');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    if (Date.now() - lastSubmitAt < 30000) { showToast('刚发布过，稍等半分钟再发下一条'); return; }
+    var submitBtn = document.getElementById('teamSubmit');
+    submitBtn.disabled = true; submitBtn.textContent = '发布中…';
+    req('/rest/v1/team_posts', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Prefer': 'return=representation' },
+      body: JSON.stringify(payload)
+    }).then(function(data){
+      lastSubmitAt = Date.now();
+      if (Array.isArray(data) && data[0]) posts.unshift(data[0]);
+      loadState = 'ready';
+      fType = ''; fDir = ''; fQ = '';
+      dirSel.value = ''; document.getElementById('teamSearch').value = '';
+      document.querySelectorAll('#teamTypePills .pill').forEach(function(x){
+        x.classList.toggle('on', x.getAttribute('data-ttype') === ''); });
+      renderPosts();
+      form.reset(); setFormOpen(false);
+      showToast('发布成功，已出现在大厅最上方');
+      gridEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }).catch(function(err){
+      showToast('发布失败：' + err.message);
+    }).then(function(){
+      submitBtn.disabled = false; submitBtn.textContent = '发布到大厅';
+    });
+  });
+
+  if (configured) {
+    banner.classList.add('live');
+    bannerText.innerHTML = '<b>组队大厅已开通。</b>发布组队帖后全校同学都能看到；联系方式默认打码，点「查看联系方式」才显示全文。';
+  }
+  loadPosts();
+})();
 </script>
 </body>
 </html>
